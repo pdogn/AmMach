@@ -1,0 +1,129 @@
+{ "skeleton": { "images": "D:/Side_Quest/Do_an_thyme/images/" },
+"PhotoshopToSpine": { "scale": 1, "padding": 1, "trim": true },
+"bones": [
+	{ "name": "root" }
+],
+"slots": [
+	{ "name": "day_bag2", "bone": "root", "attachment": "day_bag2" },
+	{ "name": "foot_r", "bone": "root", "attachment": "foot_r" },
+	{ "name": "foot_l", "bone": "root", "attachment": "foot_l" },
+	{ "name": "coat_back", "bone": "root", "attachment": "coat_back" },
+	{ "name": "finger_r_run", "bone": "root", "attachment": "finger_r_run" },
+	{ "name": "finger_r", "bone": "root", "attachment": "finger_r" },
+	{ "name": "hand_r", "bone": "root", "attachment": "hand_r" },
+	{ "name": "body", "bone": "root", "attachment": "body" },
+	{ "name": "coat_front", "bone": "root", "attachment": "coat_front" },
+	{ "name": "hand_l_b", "bone": "root", "attachment": "hand_l_b" },
+	{ "name": "finger_l", "bone": "root", "attachment": "finger_l" },
+	{ "name": "hand_l", "bone": "root", "attachment": "hand_l" },
+	{ "name": "head", "bone": "root", "attachment": "head" },
+	{ "name": "cap_l", "bone": "root", "attachment": "cap_l" },
+	{ "name": "cap_r", "bone": "root", "attachment": "cap_r" },
+	{ "name": "bag", "bone": "root", "attachment": "bag" },
+	{ "name": "day_bag1", "bone": "root", "attachment": "day_bag1" },
+	{ "name": "day2", "bone": "root", "attachment": "day2" },
+	{ "name": "day3", "bone": "root", "attachment": "day3" },
+	{ "name": "day1", "bone": "root", "attachment": "day1" },
+	{ "name": "day4", "bone": "root", "attachment": "day4" },
+	{ "name": "cloth_l_b", "bone": "root", "attachment": "cloth_l_b" },
+	{ "name": "hand_l_run", "bone": "root", "attachment": "hand_l_run" },
+	{ "name": "wp_1", "bone": "root", "attachment": "wp_1" },
+	{ "name": "leg_l_b", "bone": "root", "attachment": "leg_l_b" },
+	{ "name": "finger_b", "bone": "root", "attachment": "finger_b" },
+	{ "name": "body_b", "bone": "root", "attachment": "body_b" },
+	{ "name": "head_b", "bone": "root", "attachment": "head_b" },
+	{ "name": "cape_b", "bone": "root", "attachment": "cape_b" }
+],
+"skins": {
+	"default": {
+		"day_bag2": {
+			"day_bag2": { "x": 200, "y": -467.5, "width": 182, "height": 169 }
+		},
+		"foot_r": {
+			"foot_r": { "x": 310, "y": -588.5, "width": 118, "height": 207 }
+		},
+		"foot_l": {
+			"foot_l": { "x": 198, "y": -585, "width": 126, "height": 212 }
+		},
+		"coat_back": {
+			"coat_back": { "x": 175.5, "y": -481.5, "width": 53, "height": 175 }
+		},
+		"finger_r_run": {
+			"finger_r_run": { "x": 460, "y": -407.5, "width": 104, "height": 75 }
+		},
+		"finger_r": {
+			"finger_r": { "x": 463.5, "y": -411, "width": 117, "height": 74 }
+		},
+		"hand_r": {
+			"hand_r": { "x": 354.5, "y": -424.5, "width": 145, "height": 157 }
+		},
+		"body": {
+			"body": { "x": 246, "y": -409.5, "width": 176, "height": 137 }
+		},
+		"coat_front": {
+			"coat_front": { "x": 284.5, "y": -483, "width": 187, "height": 188 }
+		},
+		"hand_l_b": {
+			"hand_l_b": { "x": 84.5, "y": -443.5, "width": 67, "height": 133 }
+		},
+		"finger_l": {
+			"finger_l": { "x": 73, "y": -396, "width": 84, "height": 76 }
+		},
+		"hand_l": {
+			"hand_l": { "x": 136, "y": -422.5, "width": 146, "height": 183 }
+		},
+		"head": {
+			"head": { "x": 229, "y": -255, "width": 256, "height": 190 }
+		},
+		"cap_l": {
+			"cap_l": { "x": 189, "y": -359, "width": 154, "height": 96 }
+		},
+		"cap_r": {
+			"cap_r": { "x": 300, "y": -367.5, "width": 146, "height": 91 }
+		},
+		"bag": {
+			"bag": { "x": 133.5, "y": -572.5, "width": 105, "height": 107 }
+		},
+		"day_bag1": {
+			"day_bag1": { "x": 226.5, "y": -470.5, "width": 157, "height": 169 }
+		},
+		"day2": {
+			"day2": { "x": 170.5, "y": -439, "width": 69, "height": 110 }
+		},
+		"day3": {
+			"day3": { "x": 324.5, "y": -435, "width": 69, "height": 110 }
+		},
+		"day1": {
+			"day1": { "x": 96, "y": -386.5, "width": 88, "height": 63 }
+		},
+		"day4": {
+			"day4": { "x": 389, "y": -377.5, "width": 88, "height": 63 }
+		},
+		"cloth_l_b": {
+			"cloth_l_b": { "x": 1401.5, "y": -460.5, "width": 77, "height": 133 }
+		},
+		"hand_l_run": {
+			"hand_l_run": { "x": 619, "y": -302, "width": 182, "height": 228 }
+		},
+		"wp_1": {
+			"wp_1": { "x": 821, "y": -402.5, "width": 74, "height": 383 }
+		},
+		"leg_l_b": {
+			"leg_l_b": { "x": 1488, "y": -596, "width": 90, "height": 184 }
+		},
+		"finger_b": {
+			"finger_b": { "x": 1394.5, "y": -509.5, "width": 63, "height": 109 }
+		},
+		"body_b": {
+			"body_b": { "x": 1530, "y": -451, "width": 228, "height": 250 }
+		},
+		"head_b": {
+			"head_b": { "x": 1526.5, "y": -251, "width": 227, "height": 204 }
+		},
+		"cape_b": {
+			"cape_b": { "x": 1523.5, "y": -358.5, "width": 247, "height": 93 }
+		}
+	}
+},
+"animations": { "animation": {} }
+}
